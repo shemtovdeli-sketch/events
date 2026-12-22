@@ -7,7 +7,7 @@ function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){retur
 function fmt(n){ return (Math.round(n*10)/10).toLocaleString("he-IL")+" ₪"; }
 var CHECK='<svg viewBox="0 0 24 24"><path d="M9.5 16.6 5 12.1l1.4-1.4 3.1 3.1 8.1-8.1L19 7.1z"/></svg>';
 var STAR='<svg viewBox="0 0 24 24"><path d="M12 2.5l2.7 4.6 5.2 1-3.6 3.8.7 5.2-5-2.3-5 2.3.7-5.2L4.1 8.1l5.2-1z"/></svg>';
-function img(name){ return name ? "assets/menu/"+name+".jpg" : null; }
+function img(name){ return name ? "https://shemtov-deli.netlify.app/assets/menu/"+name+".jpg" : null; }
 function waUrl(text){ return "https://wa.me/"+E.contact.whatsapp+"?text="+encodeURIComponent(text); }
 function find(list,id){ for(var i=0;i<(list||[]).length;i++) if(list[i].id===id) return list[i]; return null; }
 

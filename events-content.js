@@ -205,10 +205,10 @@ window.EV = {
   /* ---- גלריה — צילומי אווירה חדשים מאור (15.12.26), צבעוניים, בלי מצות ----
      הוסרו לבקשת אור: photo7 (מחבת חריימה), photo2 (חלה/קיגל/טחינה ירוקה על עץ בהיר) */
   gallery: [
-    "assets/gallery/ev01.jpg","assets/gallery/ev02.jpg","assets/gallery/ev03.jpg",
-    "assets/gallery/ev04.jpg","assets/gallery/ev05.jpg","assets/gallery/ev06.jpg",
-    "assets/gallery/ev07.jpg","assets/gallery/ev08.jpg","assets/gallery/ev09.jpg",
-    "assets/gallery/ev10.jpg","assets/gallery/ev11.jpg","assets/gallery/ev12.jpg",
-    "assets/gallery/g17.jpg","assets/gallery/g15.jpg","assets/gallery/g08.jpg"
+    "https://shemtov-deli.netlify.app/assets/gallery/ev01.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev02.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev03.jpg",
+    "https://shemtov-deli.netlify.app/assets/gallery/ev04.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev05.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev06.jpg",
+    "https://shemtov-deli.netlify.app/assets/gallery/ev07.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev08.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev09.jpg",
+    "https://shemtov-deli.netlify.app/assets/gallery/ev10.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev11.jpg","https://shemtov-deli.netlify.app/assets/gallery/ev12.jpg",
+    "https://shemtov-deli.netlify.app/assets/gallery/g17.jpg","https://shemtov-deli.netlify.app/assets/gallery/g15.jpg","https://shemtov-deli.netlify.app/assets/gallery/g08.jpg"
   ]
 };
