@@ -480,3 +480,12 @@ html.a11y-contrast a,html.a11y-contrast a *{color:#ffeb3b!important}
 html.a11y-contrast .on{outline:3px solid #ffeb3b!important;outline-offset:-3px}
 html.a11y-contrast .btn-gold,html.a11y-contrast .nav-cta,html.a11y-contrast .btn-gold *,html.a11y-contrast .nav-cta *{background-color:#ffeb3b!important;color:#000!important}
 html.a11y-contrast input,html.a11y-contrast select,html.a11y-contrast textarea{border:2px solid #fff!important}
+
+/* ===== מעבר עברית/אנגלית ===== */
+html.i18n-wait body{visibility:hidden}
+.lang-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:40px;height:38px;padding:0 10px;border:0;border-radius:999px;
+  background:var(--cream-2);color:var(--indigo);font:800 13px/1 Heebo,Arial,sans-serif;letter-spacing:.04em;cursor:pointer;margin-inline-end:6px}
+.lang-toggle:hover{filter:brightness(.96)}
+body.theme-dark .lang-toggle{background:#24264a;color:#fff}
+html[dir="ltr"] .nc-ar svg{transform:scaleX(-1)}
+html[dir="ltr"] body{font-family:Heebo,Arial,sans-serif}
