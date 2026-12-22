@@ -8,21 +8,21 @@
 <meta property="og:title" content="קייטרינג לאירועים · מעדניית שם טוב">
 <meta property="og:description" content="מנת אירוע מלאה מ-78 ₪ לסועד, או הכל כלול ב-92 ₪. בוחרים תפריט, רואים את המחיר ומזמינים בוואטסאפ · כשר למהדרין.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://shemtovdeli-sketch.github.io/events/og-events.jpg?v=92">
+<meta property="og:image" content="https://shemtov-deli.netlify.app/events/og-events.jpg?v=92">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://shemtovdeli-sketch.github.io/events/">
+<meta property="og:url" content="https://shemtov-deli.netlify.app/events/">
 <meta property="og:locale" content="he_IL">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo.png">
+<link rel="icon" href="https://shemtov-deli.netlify.app/assets/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;600;700;800;900&display=swap&subset=hebrew" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@400;500;600;700;800;900&display=swap&subset=hebrew,latin" rel="stylesheet">
 <link rel="stylesheet" href="events.css?v=20261222a">
-<script>try{if(localStorage.getItem("shemtov_lang")==="en"){var h=document.documentElement;h.lang="en";h.dir="ltr";h.classList.add("i18n-wait");}}catch(e){}</script>
+<link rel="stylesheet" href="i18n-a11y.css?v=20261222a">
+<script>/* קביעת שפה/כיוון לפני צביעה */(function(){try{var l=localStorage.getItem("shemtov-lang");if(l!=="he"&&l!=="en")l="he";var e=document.documentElement;e.setAttribute("lang",l);e.setAttribute("dir",l==="en"?"ltr":"rtl");}catch(e){}})();</script>
 </head>
 <body>
-<a class="skip" href="#main">דלג לתוכן הראשי</a>
 <script>/* אותה בחירת עיצוב כמו באתר הראשי (נשמרת בין הדפים) */
 (function(){var d="min";try{var p=new URLSearchParams(location.search).get("style");var v=p||localStorage.getItem("shemtov_design_v1");if(v==="dark"||v==="min")d=v;}catch(e){}
 if(d==="dark")document.body.classList.add("theme-dark");})();</script>
@@ -36,16 +36,16 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 
 <nav class="nav">
   <div class="wrap">
-    <span class="basad-nav">בס״ד</span>
-    <a href="https://shemtovdeli.co.il/" aria-label="לאתר שם טוב"><img class="logo" src="assets/logo.png" alt="מעדניית שם טוב"></a>
+    <span class="basad-nav" id="navBasad">בס״ד</span>
+    <a href="https://shemtovdeli.co.il/" aria-label="לאתר שם טוב"><img class="logo" src="https://shemtov-deli.netlify.app/assets/logo.png" alt="מעדניית שם טוב"></a>
     <span class="spacer"></span>
-    <a class="nav-link" href="https://shemtovdeli.co.il/">לאתר שם טוב</a>
+    <a class="nav-link" id="navLink" href="https://shemtovdeli.co.il/">לאתר שם טוב</a>
     <button type="button" class="theme-toggle" id="themeToggle" aria-label="החלפת עיצוב" title="החלפת עיצוב">
       <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36A5.4 5.4 0 0 1 12 3z"/></svg>
       <span class="tt-label">כהה</span>
     </button>
     <a class="nav-cta" href="#quote" aria-label="להזמנה מהירה — בוחרים תפריט ורואים מחיר מיד">
-      <span class="nc-tx"><span class="nc-t">להזמנה מהירה</span><span class="nc-s">מחיר מיידי · מ-<span id="navPrice">78</span> ₪</span></span>
+      <span class="nc-tx"><span class="nc-t" id="ncT">להזמנה מהירה</span><span class="nc-s" id="ncS">מחיר מיידי · מ-<span id="navPrice">78</span> ₪</span></span>
       <span class="nc-ar" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M14.6 5.3a1 1 0 0 1 0 1.4L9.3 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></span>
     </a>
   </div>
@@ -56,15 +56,15 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
   <div class="hero-photo" style="background-image:url('https://shemtov-deli.netlify.app/assets/gallery/g19.jpg')"></div>
   <div class="hero-scrim"></div>
   <div class="wrap hero-in">
-    <img class="hero-badatz" src="assets/badatz.svg" alt="בד״ץ יורה דעה · הרב שלמה מחפוד">
-    <div class="eyebrow">קייטרינג לאירועים ושמחות</div>
-    <h1 class="hero-logo"><img src="assets/logo.png" alt="מעדניית שם טוב — קייטרינג לאירועים"></h1>
-    <p class="sub">אוכל ביתי עם נשמה לברית, בר מצווה, שבת חתן וכל שמחה. בוחרים כאן את התפריט, רואים מיד את המחיר ומזמינים.</p>
-    <div class="hero-price"><span>מנת אירוע מלאה</span><b id="heroPrice">78 ₪</b><span>לסועד</span></div>
+    <img class="hero-badatz" id="heroBadatzImg" src="https://shemtov-deli.netlify.app/assets/badatz.svg" alt="בד״ץ יורה דעה · הרב שלמה מחפוד">
+    <div class="eyebrow" id="heroEyebrow">קייטרינג לאירועים ושמחות</div>
+    <h1 class="hero-logo"><img id="heroLogoImg" src="https://shemtov-deli.netlify.app/assets/logo.png" alt="מעדניית שם טוב — קייטרינג לאירועים"></h1>
+    <p class="sub" id="heroSub">אוכל ביתי עם נשמה לברית, בר מצווה, שבת חתן וכל שמחה. בוחרים כאן את התפריט, רואים מיד את המחיר ומזמינים.</p>
+    <div class="hero-price"><span id="heroPriceL1">מנת אירוע מלאה</span><b id="heroPrice">78 ₪</b><span id="heroPriceL2">לסועד</span></div>
     <div class="hero-inc" id="heroInc"></div>
-    <div class="hero-all">או <b>הכל כלול — 92 ₪ לסועד</b>, כולל שתייה קלה ויין</div>
+    <div class="hero-all" id="heroAll">או <b>הכל כלול — 92 ₪ לסועד</b>, כולל שתייה קלה ויין</div>
     <div class="cta-row">
-      <a class="btn btn-gold" href="#quote">לבחירת התפריט והזמנה</a>
+      <a class="btn btn-gold" id="heroCtaBtn" href="#quote">לבחירת התפריט והזמנה</a>
       <a class="btn btn-ghost" id="heroWa" href="#" target="_blank" rel="noopener">שאלה מהירה בוואטסאפ</a>
     </div>
   </div>
@@ -76,16 +76,12 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 </section>
 
 <section class="wrap sec" id="how">
-  <div class="sec-head"><div class="eyebrow">איך זה עובד</div><h2>שלושה צעדים להזמנה</h2><div class="swash"></div></div>
-  <ol class="steps">
-    <li><span class="num">1</span><h3>מספרים על האירוע</h3><p>תאריך, שעה, כמה אורחים ולאן להביא.</p></li>
-    <li><span class="num">2</span><h3>מסמנים את התפריט</h3><p>סלטים, עיקריות, תוספות, ואם רוצים בנוסף: שתייה, יין, קינוחים, מלצרים.</p></li>
-    <li><span class="num">3</span><h3>שולחים את ההזמנה</h3><p>ההזמנה מגיעה אלינו בוואטסאפ, ואנחנו חוזרים אליכם לאשר תאריך ופרטים.</p></li>
-  </ol>
+  <div class="sec-head"><div class="eyebrow" id="howEyebrow">איך זה עובד</div><h2 id="howTitle">שלושה צעדים להזמנה</h2><div class="swash"></div></div>
+  <ol class="steps" id="steps"></ol>
 </section>
 
 <section class="wrap sec" id="galleryWrap">
-  <div class="sec-head"><div class="eyebrow">מהמטבח שלנו</div><h2>ככה זה נראה על השולחן</h2><div class="swash"></div></div>
+  <div class="sec-head"><div class="eyebrow" id="galEyebrow">מהמטבח שלנו</div><h2 id="galTitle">ככה זה נראה על השולחן</h2><div class="swash"></div></div>
   <div class="gallery" id="gallery"></div>
 </section>
 
@@ -94,19 +90,19 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 <!-- ================= הטופס ================= -->
 <section class="quote" id="quote">
   <div class="wrap">
-    <div class="sec-head center"><div class="eyebrow">בונים את האירוע</div><h2>התפריט והמחיר לאירוע שלכם</h2><div class="swash"></div>
-      <p class="lead">מסמנים מה רוצים, והמחיר מתעדכן תוך כדי. בסוף לוחצים "שליחת ההזמנה".</p></div>
+    <div class="sec-head center"><div class="eyebrow" id="quoteEyebrow">בונים את האירוע</div><h2 id="quoteTitle">התפריט והמחיר לאירוע שלכם</h2><div class="swash"></div>
+      <p class="lead" id="quoteLead">מסמנים מה רוצים, והמחיר מתעדכן תוך כדי. בסוף לוחצים "שליחת ההזמנה".</p></div>
 
     <form id="qf" novalidate>
       <!-- 1. האירוע -->
       <fieldset class="block" id="b-event">
-        <legend><span class="bn">1</span>פרטי האירוע</legend>
+        <legend id="legend1"><span class="bn">1</span>פרטי האירוע</legend>
         <div class="field">
           <label id="lbl-type">סוג האירוע</label>
           <div class="chips" id="eventTypes" role="group" aria-labelledby="lbl-type"></div>
         </div>
         <div class="grid2">
-          <div class="field"><label for="f-date">תאריך האירוע</label><input type="date" id="f-date" required></div>
+          <div class="field"><label for="f-date" id="lblDate">תאריך האירוע</label><input type="date" id="f-date" required></div>
           <div class="field"><label for="f-time" id="timeLabel">שעת הגעת האוכל</label><select id="f-time" aria-describedby="timeHint"></select><div class="hint" id="timeHint"></div></div>
         </div>
         <div class="field">
@@ -122,31 +118,25 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
         </div>
         <div class="field">
           <label id="lbl-del">איך האוכל מגיע?</label>
-          <div class="seg" id="delivery" role="group" aria-labelledby="lbl-del">
-            <button type="button" data-v="משלוח למקום האירוע" class="on">משלוח למקום האירוע</button>
-            <button type="button" data-v="איסוף עצמי מהמעדנייה">איסוף עצמי</button>
-          </div>
+          <div class="seg" id="delivery" role="group" aria-labelledby="lbl-del"></div>
         </div>
         <div id="locField">
           <div class="field"><label id="lbl-area">אזור המשלוח</label><div class="chips" id="areas" role="group" aria-labelledby="lbl-area"></div><div class="hint" id="areaHint"></div></div>
-          <div class="field"><label for="f-loc">כתובת / מקום האירוע</label><input type="text" id="f-loc" placeholder="למשל: בית הכנסת אוהל משה, רח׳ הנביאים 5, חיפה"></div>
+          <div class="field"><label for="f-loc" id="lblLoc">כתובת / מקום האירוע</label><input type="text" id="f-loc" placeholder="למשל: בית הכנסת אוהל משה, רח׳ הנביאים 5, חיפה"></div>
         </div>
         <div class="hint" id="pickupHint" hidden>איסוף עצמי מהמעדנייה, שד׳ וודג׳ווד 1, חיפה · א׳–ה׳ 10:00–18:00 · ו׳ 10:00–13:00</div>
       </fieldset>
 
       <!-- 2. התפריט -->
       <fieldset class="block" id="b-menu">
-        <legend><span class="bn">2</span>התפריט</legend>
+        <legend id="legend2"><span class="bn">2</span>התפריט</legend>
         <div class="pkg-line" id="pkgLine"></div>
 
         <div class="group" id="g-salads"></div>
         <div class="group" id="g-mains"></div>
         <div class="group fishq">
           <div class="gh"><h3 id="lbl-fish">מנת דגים כמנת ביניים?</h3><span class="gsub" id="fishSub"></span></div>
-          <div class="seg seg3" id="fishCourse" role="group" aria-labelledby="lbl-fish">
-            <button type="button" data-v="no" class="on">לא, תודה</button>
-            <button type="button" data-v="yes">כן, להוסיף מנת דג</button>
-          </div>
+          <div class="seg seg3" id="fishCourse" role="group" aria-labelledby="lbl-fish"></div>
           <div class="fish-pick" id="fishPick" hidden></div>
         </div>
         <div class="group" id="g-sides"></div>
@@ -156,29 +146,29 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 
       <!-- 3. תוספות ושירות -->
       <fieldset class="block" id="b-extra">
-        <legend><span class="bn">3</span>קינוחים, שתייה ושירות</legend>
+        <legend id="legend3"><span class="bn">3</span>קינוחים, שתייה ושירות</legend>
         <div class="group" id="g-drinks"></div>
         <div class="group" id="g-wine"></div>
         <div class="group" id="g-desserts"></div>
         <div class="services" id="g-services"></div>
         <p class="allergy" id="allergyNote"></p>
-        <div class="field"><label for="f-notes">עוד משהו שחשוב לנו לדעת?</label><textarea id="f-notes" rows="3" placeholder="בקשות מיוחדות, שעת הגשה, הערות לגבי האירוע..."></textarea></div>
+        <div class="field"><label for="f-notes" id="lblNotes">עוד משהו שחשוב לנו לדעת?</label><textarea id="f-notes" rows="3" placeholder="בקשות מיוחדות, שעת הגשה, הערות לגבי האירוע..."></textarea></div>
       </fieldset>
 
       <!-- 4. פרטים ושליחה -->
       <fieldset class="block" id="b-contact">
-        <legend><span class="bn">4</span>הפרטים שלכם</legend>
+        <legend id="legend4"><span class="bn">4</span>הפרטים שלכם</legend>
         <div class="grid2">
-          <div class="field"><label for="f-name">שם מלא</label><input type="text" id="f-name" autocomplete="name" required></div>
-          <div class="field"><label for="f-phone">טלפון</label><input type="tel" id="f-phone" autocomplete="tel" inputmode="tel" required placeholder="05X-XXXXXXX"></div>
+          <div class="field"><label for="f-name" id="lblName">שם מלא</label><input type="text" id="f-name" autocomplete="name" required></div>
+          <div class="field"><label for="f-phone" id="lblPhone">טלפון</label><input type="tel" id="f-phone" autocomplete="tel" inputmode="tel" required placeholder="05X-XXXXXXX"></div>
         </div>
-        <div class="field"><label for="f-email">אימייל <span class="opt">(לא חובה)</span></label><input type="email" id="f-email" autocomplete="email"></div>
+        <div class="field"><label for="f-email" id="lblEmail">אימייל <span class="opt">(לא חובה)</span></label><input type="email" id="f-email" autocomplete="email"></div>
         <input type="text" id="f-bot" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 
         <div class="estimate" id="estimate"></div>
         <div class="errbox" id="errbox" hidden></div>
         <button type="submit" class="btn btn-gold btn-wide" id="sendBtn">שליחת ההזמנה</button>
-        <p class="fine">ההזמנה נשלחת אלינו בוואטסאפ ונשמרת אצלנו. נחזור אליכם לאשר את התאריך והפרטים. המחיר שמוצג הוא המחיר לתשלום, כולל מע״מ.</p>
+        <p class="fine" id="fine">ההזמנה נשלחת אלינו בוואטסאפ ונשמרת אצלנו. נחזור אליכם לאשר את התאריך והפרטים. המחיר שמוצג הוא המחיר לתשלום, כולל מע״מ.</p>
       </fieldset>
     </form>
   </div>
@@ -191,11 +181,11 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 
 <footer class="footer">
   <div class="wrap">
-    <img class="logo" src="assets/logo.png" alt="מעדניית שם טוב">
+    <img class="logo" src="https://shemtov-deli.netlify.app/assets/logo.png" alt="מעדניית שם טוב">
     <div class="frow" id="footRow"></div>
-    <img class="badatz" src="assets/badatz.svg" alt="בד״ץ יורה דעה">
+    <img class="badatz" src="https://shemtov-deli.netlify.app/assets/badatz.svg" alt="בד״ץ יורה דעה">
     <div class="copy">מעדניית שם טוב · ט.ל.ח</div>
-    <div class="a11y-foot"><a href="accessibility.html">הצהרת נגישות</a></div>
+    <div class="a11y-foot"><a href="accessibility.html" id="footStmtLink">הצהרת נגישות</a></div>
   </div>
 </footer>
 
@@ -210,8 +200,8 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
 <!-- מסך תודה -->
 <div class="done" id="done" hidden>
   <div class="done-card">
-    <img src="assets/logo.png" alt="" class="done-logo">
-    <h2>תודה! ההזמנה התקבלה</h2>
+    <img src="https://shemtov-deli.netlify.app/assets/logo.png" alt="" class="done-logo">
+    <h2 id="doneH2">תודה! ההזמנה התקבלה</h2>
     <p id="doneTxt">אם הוואטסאפ לא נפתח אוטומטית, לחצו על הכפתור כדי לשלוח לנו את ההזמנה.</p>
     <a class="btn btn-gold btn-wide" id="doneWa" href="#" target="_blank" rel="noopener">שליחת ההזמנה בוואטסאפ</a>
     <button type="button" class="btn btn-ghost-dark btn-wide" id="doneCopy">העתקת סיכום ההזמנה</button>
@@ -225,10 +215,10 @@ if(d==="dark")document.body.classList.add("theme-dark");})();</script>
   <img id="lbImg" alt="">
 </div>
 
-<script src="events-i18n.js?v=20261222a"></script>
 <script src="events-content.js?v=20261222a"></script>
+<script src="i18n-a11y.js?v=20261222a"></script>
 <script src="events.js?v=20261222a"></script>
-<script src="events-bot.js?v=20261222a"></script>
+<script src="events-bot.js?v=20261221a"></script>
 <script src="a11y.js?v=20261222a"></script>
 </body>
 </html>

@@ -9,7 +9,7 @@
 (function(){
 var E = window.EV; if(!E) return;
 var API = "https://vesper-11028d75.base44.app/functions/siteChat";
-var AV = "assets/bot-avatar.png";
+var AV = "https://shemtov-deli.netlify.app/assets/bot-avatar.png";
 var KEY = "shemtov_event_bot_v1";
 
 /* ---------- שבת ----------
@@ -385,7 +385,7 @@ function lead(text){
   var data={"form-name":"event-quote",name:a.name||"",phone:a.phone||"",email:"",event_type:a.type||"",
     event_date:/^\d{4}-/.test(a.date||"")?a.date:"",event_time:a.time||"",guests:a.guests||"",location:[a.place,a.city].filter(Boolean).join(", "),
     delivery:/איסוף/.test(a.place||"")?"איסוף עצמי":"משלוח",estimate:"",summary:"[מהצ׳אט] \n"+text};
-  try{ fetch("https://shemtov-deli.netlify.app/",{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},
+  try{ fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},
     body:Object.keys(data).map(function(k){ return encodeURIComponent(k)+"="+encodeURIComponent(data[k]); }).join("&"),keepalive:true}).catch(function(){}); }catch(e){}
 }
 function action(act){ if(act==="fill") fillForm(); }
